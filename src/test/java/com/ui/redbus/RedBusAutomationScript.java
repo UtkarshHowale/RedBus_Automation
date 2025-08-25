@@ -21,7 +21,7 @@ public class RedBusAutomationScript {
 
         ChromeOptions options = new ChromeOptions();
         options.addArguments("--start-maximized");
-        options.addArguments("--disabled-notifications");
+        options.addArguments("--disable-notifications");
         wd = new ChromeDriver(options);
         wait = new WebDriverWait(wd, Duration.ofSeconds(30L));
         JavascriptExecutor js = (JavascriptExecutor) wd;
